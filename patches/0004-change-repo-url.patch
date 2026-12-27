@@ -8,8 +8,8 @@ diff --git a/contrib/svt-av1/module.defs b/contrib/svt-av1/module.defs
 -SVT-AV1.FETCH.url     = https://github.com/HandBrake/HandBrake-contribs/releases/download/contribs2/SVT-AV1-4.3.1.tar.gz
 -SVT-AV1.FETCH.url    += https://github.com/AOMediaCodec/SVT-AV1/archive/refs/tags/v4.3.1.tar.gz
 -SVT-AV1.FETCH.sha256  = ad94f481cb74821af183f37f4533fc52324b76ffbd98ec7723e282bab0cf9fc4
-+SVT-AV1.FETCH.url      = https://github.com/Uranite/HandBrake-SVT-AV1-Tritium/releases/download/contribs/svt-av1-tritium-257c36297b92.tar.gz
-+SVT-AV1.FETCH.sha256   = b5cc3968d1d8a273fa92925e4875ba34da8584c8b8093361709de68470c80cce
++SVT-AV1.FETCH.url      = https://github.com/Uranite/HandBrake-SVT-AV1-Tritium/releases/download/contribs/svt-av1-tritium-8612b55f99db.tar.gz
++SVT-AV1.FETCH.sha256   = 3f45d2d3ebc319fc6ca6c143990509117e41034a6f123195ec5cb77c9e47844b
  
  SVT-AV1.GCC.args.c_std =
  
